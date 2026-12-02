@@ -253,7 +253,8 @@
 	#格式为 modid:item_id 或 modid:item_id|mutates；带 mutates 的条目会取出、执行 tick 并存回以保存 NBT，其他条目使用只读副本。
 	passiveTickItems = ["reliquary:pyromancer_staff|mutates", "enigmaticaddons:artificial_flower|mutates", "forbidden_arcanus:spectral_eye_amulet|mutates", "apotheosis:potion_charm|mutates", "muyimeng_charm:fused_potion_charm|mutates", "composite_material:primitive_totem"]
 	#九剑书生效数量上限
-	#统计玩家背包和共振盘中的九剑书；超出数量不生效，原版快捷栏上限为 9。
+	#快捷栏和共振盘共用此数量上限，优先统计快捷栏武器。
+	#勇者章节九剑九意的剑数和额外伤害均按此上限统计拔刀剑。
 	#Range: 1 ~ 36
 	nineSwordMaxCount = 9
 

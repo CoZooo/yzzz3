@@ -183,6 +183,9 @@ craftingTable.addShapeless("forbidden_arcanus.divine_pact.copy.1", <item:forbidd
 craftingTable.addShapeless("forbidden_arcanus.divine_pact.copy.2", <item:forbidden_arcanus:divine_pact>*2, [<item:forbidden_arcanus:divine_pact>, <item:ancient_aether:ancient_dungeon_key>]);
 craftingTable.addShapeless("forbidden_arcanus.maledictus_pact.copy", <item:forbidden_arcanus:maledictus_pact>*2, [<item:forbidden_arcanus:maledictus_pact>, <item:ancient_aether:ancient_dungeon_key>]);
 
+//腐化水晶
+craftingTable.addShapeless("forbidden_arcanus.corrupted_arcane_crystal", <item:forbidden_arcanus:corrupted_arcane_crystal>, [<item:forbidden_arcanus:arcane_crystal>, <item:forbidden_arcanus:corrupti_dust>]);
+
 //埃德木谜之炖菜桶
 craftingTable.addShapeless("forbidden_arcanus.edelwood_suspicious_stew_bucket", <item:forbidden_arcanus:edelwood_suspicious_stew_bucket>, [<item:forbidden_arcanus:edelwood_bucket>, <item:minecraft:suspicious_stew>.anyDamage()]);
 

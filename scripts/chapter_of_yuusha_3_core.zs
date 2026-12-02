@@ -124,7 +124,7 @@ recipes.addJsonRecipe("chapter_of_yuusha_3_core.eternal_day_flat_dimension",{
 <tag:items:curios:god_hand>.add(<item:chapter_of_yuusha_3_core:nine_sword_books>);
 
 //
-stoneCutter.addRecipe("chapter_of_yuusha_3_core.piercing.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3, id: "chapter_of_yuusha_3_core:piercing"}]}), <item:avaritia:diamond_lattice>);
+//stoneCutter.addRecipe("chapter_of_yuusha_3_core.piercing.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3, id: "chapter_of_yuusha_3_core:piercing"}]}), <item:avaritia:diamond_lattice>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.dampening_penetration.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 5, id: "chapter_of_yuusha_3_core:dampening_penetration"}]}), <item:hmag:endless_pearl>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.dampening_penetration.re.2", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 10, id: "chapter_of_yuusha_3_core:dampening_penetration"}]}), <item:apotheosis:infused_breath>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.fluid_penetration.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 1, id: "chapter_of_yuusha_3_core:fluid_penetration"}]}), <item:hmag:endless_pearl>);

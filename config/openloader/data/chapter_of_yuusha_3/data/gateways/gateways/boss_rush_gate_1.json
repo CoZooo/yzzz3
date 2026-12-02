@@ -404,7 +404,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 49
 					}
 				}
             ],

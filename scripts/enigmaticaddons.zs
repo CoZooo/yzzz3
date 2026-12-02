@@ -77,7 +77,7 @@ craftingTable.addShaped("enigmaticaddons.violence_scroll", <item:enigmaticaddons
 
 //说明
 <item:enigmaticaddons:enigmatic_pearl>.addTooltip("\u00A7c新增击杀消失的天使有几率获得");
-<item:enigmaticaddons:quartz_scepter>.addTooltip("\u00A7e右击享受箭术技能、各种投射物等加成");
+<item:enigmaticaddons:quartz_scepter>.addTooltip("\u00A7e右击享受箭术PMMO等级、投射物等加成");
 <item:enigmaticaddons:quartz_scepter>.addTooltip("\u00A7c若同时佩戴精灵手环，会无法发射魔法匕首");
 <item:enigmaticaddons:quartz_scepter>.addTooltip("\u00A73据说双刃剑附魔反而会导致此武器伤害降低");
 <item:enigmaticaddons:quartz_scepter>.addTooltip("\u00A76更多信息详见疾矢章节任务");

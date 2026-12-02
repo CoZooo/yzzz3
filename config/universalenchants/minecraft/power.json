@@ -21,7 +21,9 @@
     "slashblade:slashblade_white",
     "slashblade:slashblade",
     "apotheosis:bow_tome",
-    "cataclysm:wrath_of_the_desert"
+    "cataclysm:wrath_of_the_desert",
+    "enigmaticaddons:dragon_bow",
+    "goety_revelation:bow_of_revelation"
   ],
   "incompatible": [
     "majruszsenchantments:incompatibility_curse"

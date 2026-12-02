@@ -66,8 +66,8 @@
 				{
 					"type": "gateways:mob_effect",
 					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
+						"effect": "enigmaticaddons:pure_resistance",
+						"amplifier": 0
 					}
 				}
             ],
@@ -401,11 +401,9 @@
 					}
 				},
 				{
-					"type": "gateways:mob_effect",
-					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
-					}
+					"attribute": "obscure_api:dodge",
+					"operation": "ADDITION",
+					"value": 0.75
 				}
             ],
 			"rewards": [

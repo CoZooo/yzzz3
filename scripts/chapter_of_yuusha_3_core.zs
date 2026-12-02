@@ -33,6 +33,7 @@ import crafttweaker.api.item.property.Rarity;
 //
 craftingTable.remove(<item:goose_hardtack:goose_hardtack>);
 craftingTable.addShapeless("goose_hardtack.goose_hardtack", <item:goose_hardtack:goose_hardtack>, [<item:farmersdelight:wheat_dough>, <item:youkaishomecoming:bowl_of_cream>, <item:crockpot:syrup>]);
+craftingTable.addShapeless("goose_hardtack.goose_hardtack.re", <item:goose_hardtack:goose_hardtack>, [<item:goose_hardtack:goose_hardtack>.anyDamage()]);
 
 //悬赏终端
 craftingTable.remove(<item:betterbounty:bounty_terminal>);

@@ -108,7 +108,8 @@ craftingTable.remove(<item:prinegorerouse:fatestar>);
 //
 <tag:items:nethersdelight:tools/hunting_tools>.add(<item:slashblade:slashblade_white>);
 
-
+//
+//<item:goety_revelation:apocalyptium_chestplate>.anyDamage().addGlobalAttributeModifier(<attribute:slashblade:slashblade_damage> , "attribute.apocalyptium_chestplate.1", 100, crafttweaker.api.entity.attribute.AttributeOperation.MULTIPLY_BASE, [<constant:minecraft:equipmentslot:chest>]);
 
 
 

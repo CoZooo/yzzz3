@@ -178,7 +178,7 @@ stoneCutter.addRecipe("celestial_enchantments.enchanted_book.dragging_curse", <i
 <item:celestial_artifacts:red_ruby_bracelet>.anyDamage().addTooltip("\u00A7c新增击杀绯红屠戮者有几率获得");
 <item:celestial_artifacts:spirit_bracelet>.anyDamage().addTooltip("\u00A76只能通过开启丛林宝箱获得，丛林宝箱可通过贸易商人刷怪蛋获取");
 <item:celestial_artifacts:spirit_bracelet>.anyDamage().addTooltip("\u00A7e投射物伤害仅加成大部分箭矢类、三叉戟右击技能和极少模组弹射物，不包括大部分枪械和法术");
-<item:celestial_artifacts:spirit_bracelet>.anyDamage().addTooltip("\u00A7c请勿随便佩戴，可能会导致奥术方匣、魔法石英权杖等物品无法使用");
+//<item:celestial_artifacts:spirit_bracelet>.anyDamage().addTooltip("\u00A7c请勿随便佩戴，可能会导致奥术方匣、魔法石英权杖等物品无法使用");
 <item:celestial_artifacts:spirit_necklace>.anyDamage().addTooltip("\u00A7c只能在击杀沼泽巨颌怪后通过制作获得");
 <item:celestial_artifacts:spirit_necklace>.anyDamage().addTooltip("\u00A76无法通过开启丛林宝箱获得");
 <item:celestial_artifacts:spirit_necklace>.anyDamage().addTooltip("\u00A7e投射物伤害仅加成大部分箭矢类、三叉戟右击技能和极少模组弹射物，不包括大部分枪械和法术");

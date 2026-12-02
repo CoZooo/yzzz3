@@ -2,6 +2,18 @@
   "schema": 1,
   "entries": [
     {
+      "query": "@gate",
+      "favorite": false
+    },
+    {
+      "query": "datia",
+      "favorite": false
+    },
+    {
+      "query": "fengwu",
+      "favorite": false
+    },
+    {
       "query": "dah",
       "favorite": false
     },

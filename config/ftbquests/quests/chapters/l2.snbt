@@ -3926,7 +3926,7 @@
 			tasks: [{
 				consume_items: true
 				id: "1E9B252CF7A431DA"
-				item: "callfromthedepth_:soulbow"
+				item: "callfromthedepth_:immemorialingot"
 				match_nbt: false
 				type: "item"
 			}]

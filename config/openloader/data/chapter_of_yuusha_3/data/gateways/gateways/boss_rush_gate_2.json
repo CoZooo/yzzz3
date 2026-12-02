@@ -56,14 +56,7 @@
                     "attribute": "generic.attack_damage",
                     "operation": "MULTIPLY_TOTAL",
                     "value": 5.0
-                },
-				{
-					"type": "gateways:mob_effect",
-					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
-					}
-				}
+                }
             ],
 			"rewards": [
 				{

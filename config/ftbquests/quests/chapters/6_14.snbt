@@ -155,7 +155,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["784D58719ED23AD0"]
+			dependencies: ["0AC48CF2B045F89E"]
 			description: [
 				"众所周知，村庄里最有价值的战利品是村民...以及悬赏板。"
 				""
@@ -255,7 +255,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["784D58719ED23AD0"]
+			dependencies: ["0AC48CF2B045F89E"]
 			description: [
 				"当找不到村庄，又很需要村民发展的时候，可以考虑制作："
 				"{ \"text\": \"村民招揽牌\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1562887F81A8DE78\" } }"
@@ -285,6 +285,8 @@
 			dependencies: ["0AC48CF2B045F89E"]
 			description: ["你醒了，上一世的轮回仿佛大梦一场，恍惚间看到了自己的未来......"]
 			disable_toast: true
+			hide_dependency_lines: false
+			hide_dependent_lines: true
 			icon: "bhc:red_heart"
 			id: "784D58719ED23AD0"
 			rewards: [{

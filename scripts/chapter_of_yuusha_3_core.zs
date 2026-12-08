@@ -100,7 +100,7 @@ recipes.addJsonRecipe("chapter_of_yuusha_3_core.eternal_day_flat_dimension",{
 <item:endless_slash_curse:endless_slash_curse>.anyDamage().addTooltip("\u00A7c佩戴后埋伏性狩猎在非冷却期间击杀生物不会进入冷却");
 <item:endless_slash_curse:endless_slash_curse>.anyDamage().addTooltip("\u00A76只有选择玩家是刺客世界线才能获取");
 <item:better_beacon:better_beacon_sss>.anyDamage().addTooltip("\u00A7c佩戴时将自身的负面效果传递给目标生物");
-<item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A7e佩戴时任意攻击均可清除目标药水效果");
+<item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A76佩戴时任意攻击均可清除目标药水效果");
 <item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A7c佩戴后使用部分拔刀剑的SA会崩游戏");
 <item:better_beacon:better_beacon_sss>.setMaxStackSize(1);
 <item:better_beacon:pure_eden>.setMaxStackSize(1);

@@ -142,7 +142,7 @@
 		[coreSettings.enchantmentsSettings.magicEnergy]
 			#每级属性增加
 			#Range: 0.0 ~ 3.4028234663852886E38
-			value = 0.05
+			value = 0.5
 			#最大生效属性
 			#Range: 0 ~ 255
 			max = 20

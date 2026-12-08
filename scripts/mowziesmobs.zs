@@ -3,6 +3,7 @@ import mods.jeitweaker.Jei;
 //说明
 
 <item:mowziesmobs:elokosa_paw_new>.addTooltip("\u00A76可在新月时击杀片翼天使复制体获得");
+<item:mowziesmobs:elokosa_paw_new>.addTooltip("\u00A7e右击有冷却时间，可用终末之环取消");
 <item:mowziesmobs:ice_crystal>.anyDamage().addTooltip("\u00A7c右击技能为非玩家伤害");
 <item:mowziesmobs:ice_crystal>.anyDamage().addTooltip("\u00A7e击杀生物不能获得必须玩家击杀的掉落物");
 <item:mowziesmobs:ice_crystal>.anyDamage().addTooltip("\u00A76也无法获得玩家的伤害加成");

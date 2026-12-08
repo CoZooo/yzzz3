@@ -404,7 +404,7 @@ craftingTable.addShaped("celestial_artifacts.backtrack_mirror", <item:celestial_
 
 //疾行项链
 craftingTable.remove(<item:celestial_artifacts:gallop_necklace>);
-craftingTable.addShaped("celestial_artifacts.gallop_necklace", <item:celestial_artifacts:gallop_necklace>, [[<item:minecraft:echo_shard>, <item:minecraft:netherite_scrap>, <item:minecraft:echo_shard>], [<item:embers:lead_ingot>, <item:celestial_core:treasure_fragment>, <item:embers:lead_ingot>], [<item:minecraft:sugar>, <item:minecraft:rabbit_foot>, <item:minecraft:sugar>]]);
+craftingTable.addShaped("celestial_artifacts.gallop_necklace", <item:celestial_artifacts:gallop_necklace>, [[<item:minecraft:echo_shard>, <item:minecraft:netherite_scrap>, <item:minecraft:echo_shard>], [<item:eidolon:lead_ingot>, <item:celestial_core:treasure_fragment>, <item:eidolon:lead_ingot>], [<item:minecraft:sugar>, <item:minecraft:rabbit_foot>, <item:minecraft:sugar>]]);
 
 //忏悔之镜
 craftingTable.remove(<item:celestial_artifacts:repent_mirror>);

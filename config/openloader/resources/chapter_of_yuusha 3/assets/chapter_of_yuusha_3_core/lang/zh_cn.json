@@ -1,4 +1,7 @@
 {
+  "item.chapter_of_yuusha_3_core.ember_night_gleam": "{flow}烬夜鎏光{/flow}",
+  "item.chapter_of_yuusha_3_core.ember_night_gleam.tooltip": "佩戴后，你所有的仆从造成的伤害获得无法被免疫、无法被减免、无法被取消的效果",
+
   "dimension.chapter_of_yuusha_3_core.eternal_day_flat_dimension": "永昼空境",
   "dimension.chapter_of_yuusha_3_core.eternal_night_flat_dimension": "永夜空境",
   

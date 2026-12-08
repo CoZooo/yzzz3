@@ -77,6 +77,7 @@ import mods.jeitweaker.Jei;
 <item:forbidden_arcanus:test_tube>.anyDamage().addTooltip("\u00A76试管需放在物品栏内而不是副手");
 <item:forbidden_arcanus:test_tube>.anyDamage().addTooltip("\u00A7c如果血液量过高，放入赫菲斯托斯锻炉可能会导致变为负值");
 <item:forbidden_arcanus:mystical_dagger>.anyDamage().addTooltip("\u00A76需按咒法章节解锁邪术学研究才能看到合成表");
+<item:forbidden_arcanus:soul_extractor>.anyDamage().addTooltip("\u00A76右击也可用于击杀灵魂生物");
 
 <item:forbidden_arcanus:aurum_planks>.addTooltip("\u00A7c黄金树在繁花森林自然生成");
 <item:forbidden_arcanus:aurum_planks>.addTooltip("\u00A76详见上层世界章节黄金树苗任务");

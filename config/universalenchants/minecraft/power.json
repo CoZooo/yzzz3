@@ -1,6 +1,7 @@
 {
   "schemaVersion": 2,
   "items": [
+    "minecraft:crossbow",
     "minecraft:bow",
     "goety:hunters_bow",
     "wizards_reborn:arcane_wood_bow",

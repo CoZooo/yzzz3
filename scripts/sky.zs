@@ -4,7 +4,8 @@ import mods.jeitweaker.Jei;
 craftingTable.addShapeless("farmersdelight.cutting_board.sky", <item:farmersdelight:cutting_board>, [<item:minecraft:stripped_oak_log>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("minecraft.oak_sapling.sky", <item:minecraft:oak_sapling>, [<item:minecraft:oak_planks>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("minecraft.glass_bottle.sky", <item:minecraft:glass_bottle>, [<item:minecraft:paper>, <item:goety:philosophers_stone>.reuse()]);
-craftingTable.addShapeless("reliquary.fertile_potion.sky", <item:reliquary:fertile_potion>, [<item:minecraft:stick>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("reliquary.fertile_potion.sky.1", <item:reliquary:fertile_potion>, [<item:minecraft:stick>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("reliquary.fertile_potion.sky.2", <item:reliquary:fertile_potion>, [<item:born_in_chaos_v1:corpse_maggot>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("slashblade_useful_addon.proud_soul_sampling.sky.1", <item:slashblade_useful_addon:proud_soul_sampling>, [<item:malum:runewood_sapling>, <item:goety:philosophers_stone>.reuse(), <item:irons_spellbooks:blood_vial>, <item:irons_spellbooks:blood_vial>]);
 craftingTable.addShapeless("slashblade_useful_addon.proud_soul_sampling.sky.2", <item:slashblade_useful_addon:proud_soul_sampling>, [<item:malum:azure_runewood_sapling>, <item:goety:philosophers_stone>.reuse(), <item:irons_spellbooks:blood_vial>, <item:irons_spellbooks:blood_vial>]);
 craftingTable.addShapeless("minecraft.pointed_dripstone.sky", <item:minecraft:pointed_dripstone>, [<item:minecraft:smooth_stone>, <item:goety:philosophers_stone>.reuse()]);
@@ -309,7 +310,19 @@ recipes.addJsonRecipe("callfromthedepth_.jawsappleeat.sky",{
     post:  {  type: "drop_item",  item: "callfromthedepth_:jawsappleeat", count : 1}
 });
 
-
+//考古
+recipes.addJsonRecipe("graveyard.ore_loot.sky",{ 
+    type:"lychee:block_interacting",
+    item_in: { item: "minecraft:cobweb" },
+    block_in: "minecraft:sand",
+    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_sand{LootTable:\"graveyard:chests/ore_loot\"} replace minecraft:sand"}
+});
+recipes.addJsonRecipe("treasurebags.nature.sky",{ 
+    type:"lychee:block_interacting",
+    item_in: { item: "yuusha:maggot_7" },
+    block_in: "minecraft:gravel",
+    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_gravel{LootTable:\"treasurebags:bags/nature\"} replace minecraft:gravel"}
+});
 
 
 

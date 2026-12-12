@@ -188,7 +188,7 @@
 			description: [
 				"常用一：打开物品栏后，用鼠标对着物品按R键、U键可查看合成表。按N键可快速打开任务。同时按下Ctrl+B键可开关复述功能。"
 				""
-				"&e常用二：在查看FTB任务时，按下Ctrl+F键可查找任务。"
+				"&e常用二：在查看FTB任务时，按下Ctrl+F键可查找任务。按Ctrl+L键可查看更好的成就界面。"
 				""
 				"&6常用三：按E键后查看左上角可进行FTB队伍和圈地。按M键可打开地图，左下角有配置，左上角可进行圈地及一键删除死亡点。在FTB圈地范围内能防止生物破坏方块。"
 				""
@@ -3494,6 +3494,13 @@
 					team_reward: false
 					title: "&e灵墟等级 +100级"
 					type: "pmmo:levelreward"
+				}
+				{
+					auto: "enabled"
+					id: "2437FC70B1216EE7"
+					item: "yuusha:focus_8"
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [{

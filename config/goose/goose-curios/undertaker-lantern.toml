@@ -1,0 +1,180 @@
+
+[undertaker_lantern]
+	#【活体剥魂】使用灵灾镰刀对目标累计造成多少最大生命值比例伤害可扯出一次精魂，范围：0.005-1.0，推荐：0.08
+	#0.08 表示每造成目标 8% 最大生命伤害扯出一次精魂，对所有存活生物生效
+	#Range: 0.005 ~ 1.0
+	hpRatioPerExtraction = 0.08
+	#【活体剥魂】两次活体剥魂之间的最短触发间隔（tick），范围：0-200，推荐：5
+	#Range: 0 ~ 200
+	extractionMinIntervalTicks = 5
+	#【活体剥魂】每次触发扯出的悬浮精魂数量，范围：1-8，推荐：2
+	#Range: 1 ~ 8
+	spiritsPerExtraction = 2
+	#【活体剥魂】单名玩家在战场上同时存在的悬浮精魂上限，范围：1-48，推荐：12
+	#Range: 1 ~ 48
+	maxActiveFieldSpirits = 12
+	#【活体剥魂】精魂散布在目标四周的最小水平半径（格），范围：0.8-16.0，推荐：2.8
+	#Range: 0.8 ~ 16.0
+	scatterMinRadius = 2.8
+	#【活体剥魂】精魂散布在目标四周的最大水平半径（格），范围：1.2-24.0，推荐：5.2
+	#Range: 1.2 ~ 24.0
+	scatterMaxRadius = 5.2
+	#【活体剥魂】精魂扯出后向外飞散的稳定时间（tick），期间不会被贴身挥砍瞬间误吸，范围：0-80，推荐：12
+	#Range: 0 ~ 80
+	pickupArmDelayTicks = 12
+	#【群魂送葬】玩家靠近悬浮精魂多少格以内时触发原版精魂飞向玩家拾取效果，范围：0.5-10.0，推荐：2.0
+	#Range: 0.5 ~ 10.0
+	pickupAttractRadius = 2.0
+	#【群魂送葬】拾取精魂叠加「送葬奏鸣」的最大层数，范围：1-20，推荐：8
+	#Range: 1 ~ 20
+	maxCadenceStacks = 8
+	#【群魂送葬】「送葬奏鸣」持续时间（tick，20 tick = 1 秒），范围：20-1200，推荐：160
+	#Range: 20 ~ 1200
+	cadenceDurationTicks = 160
+	#【群魂送葬】每层「送葬奏鸣」提供的攻击速度加成比例，范围：0.0-1.0，推荐：0.08（+8%/层）
+	#Range: 0.0 ~ 1.0
+	attackSpeedPerStack = 0.08
+	#【群魂送葬】每层「送葬奏鸣」提供的护甲与韧性穿透比例，范围：0.0-0.5，推荐：0.075（7.5%/层）
+	#Range: 0.0 ~ 0.5
+	armorPenetrationPerStack = 0.075
+	#【群魂送葬】镰刀横扫引爆周围精魂所需的最低攻击蓄力比例，范围：0.1-1.0，推荐：0.85
+	#Range: 0.1 ~ 1.0
+	minChargeForSweep = 0.85
+	#【群魂送葬】镰刀蓄力横扫引爆周围悬浮精魂的检索半径（格），范围：1.5-24.0，推荐：7.5
+	#Range: 1.5 ~ 24.0
+	sweepDetonateRadius = 7.5
+	#【群魂送葬】每枚精魂引爆时的属性连锁波及半径（格），范围：1.5-20.0，推荐：6.5
+	#Range: 1.5 ~ 20.0
+	chainEffectRadius = 6.5
+	#【邪恶精魂·邪恶破甲】单枚引爆造成的攻击力倍率伤害，范围：0.0-10.0，推荐：0.75
+	#Range: 0.0 ~ 10.0
+	wickedBurstAttackMultiplier = 0.75
+	#【邪恶精魂·邪恶破甲】每层削减目标护甲的比例，范围：0.0-0.5，推荐：0.15（-15%/层）
+	#Range: 0.0 ~ 0.5
+	wickedArmorReductionPerStack = 0.15
+	#【邪恶精魂·邪恶破甲】每层使目标受到的伤害提高比例，范围：0.0-1.0，推荐：0.08（+8%/层）
+	#Range: 0.0 ~ 1.0
+	wickedVulnerabilityPerStack = 0.08
+	#【邪恶精魂·邪恶破甲】最大叠加层数，范围：1-12，推荐：4
+	#Range: 1 ~ 12
+	wickedMaxStacks = 4
+	#【邪恶精魂·邪恶破甲】持续时间（tick），范围：20-1200，推荐：120
+	#Range: 20 ~ 1200
+	wickedDurationTicks = 120
+	#【神圣精魂·神圣净血】单枚引爆回复玩家最大生命值的比例，范围：0.0-1.0，推荐：0.05
+	#Range: 0.0 ~ 1.0
+	sacredHealMaxHpRatio = 0.05
+	#【神圣精魂·神圣净血】单枚引爆额外回复的固定生命值，范围：0.0-200.0，推荐：2.0
+	#Range: 0.0 ~ 200.0
+	sacredFlatHeal = 2.0
+	#【神圣精魂·神圣净血】单枚引爆驱散玩家负面状态的数量，范围：0-10，推荐：1
+	#Range: 0 ~ 10
+	sacredCleanseCount = 1
+	#【神圣精魂·神圣净血】单枚引爆对周围敌人造成其最大生命值比例伤害，范围：0.0-0.5，推荐：0.025
+	#Range: 0.0 ~ 0.5
+	sacredTargetMaxHpDamageRatio = 0.025
+	#【神圣精魂·神圣净血】单枚引爆的最大生命比例伤害上限，范围：1.0-10000.0，推荐：90.0
+	#Range: 1.0 ~ 10000.0
+	sacredMaxDamagePerSpirit = 90.0
+	#【奥术精魂·奥术轰炸】单枚引爆的基础魔法伤害，范围：0.0-500.0，推荐：6.0
+	#Range: 0.0 ~ 500.0
+	arcaneBombardBaseDamage = 6.0
+	#【奥术精魂·奥术轰炸】单枚引爆附加的玩家攻击力倍率，范围：0.0-10.0，推荐：1.65
+	#Range: 0.0 ~ 10.0
+	arcaneBombardAttackMultiplier = 1.65
+	#【狱火精魂·狱火焚脉】单枚引爆造成的攻击力倍率伤害，范围：0.0-10.0，推荐：1.10
+	#Range: 0.0 ~ 10.0
+	infernalAttackMultiplier = 1.1
+	#【狱火精魂·狱火焚脉】单枚引爆点燃敌人的持续秒数，范围：1-60，推荐：6
+	#Range: 1 ~ 60
+	infernalBurnSeconds = 6
+	#【狱火精魂·狱火焚脉】对处于燃烧状态的目标额外造成其已损失生命值比例伤害，范围：0.0-0.5，推荐：0.03（3%）
+	#Range: 0.0 ~ 0.5
+	infernalMissingHpRatio = 0.03
+	#【狱火精魂·狱火焚脉】单枚已损生命比例附加伤害上限，范围：1.0-10000.0，推荐：120.0
+	#Range: 1.0 ~ 10000.0
+	infernalMaxBonusDamagePerSpirit = 120.0
+	#【大地精魂·大地震垒】单枚引爆造成的攻击力倍率伤害（附带击退与迟缓），范围：0.0-10.0，推荐：0.90
+	#Range: 0.0 ~ 10.0
+	earthenAttackMultiplier = 0.9
+	#【大地精魂·大地震垒】单枚引爆为玩家转化的伤害吸收护盾（自身最大生命值比例），范围：0.0-1.0，推荐：0.08（8%）
+	#Range: 0.0 ~ 1.0
+	earthenShieldMaxHpRatio = 0.08
+	#【大地精魂·大地震垒】岩甲护盾叠加的最大生命值比例上限，范围：0.05-2.0，推荐：0.40（40%）
+	#Range: 0.05 ~ 2.0
+	earthenMaxShieldMaxHpRatio = 0.4
+	#【大地精魂·大地震垒】岩甲护盾与敌人迟缓持续时间（tick），范围：20-1200，推荐：120
+	#Range: 20 ~ 1200
+	earthenDurationTicks = 120
+	#【澄空精魂·澄空裂风】单枚引爆造成的攻击力倍率伤害，范围：0.0-10.0，推荐：0.85
+	#Range: 0.0 ~ 10.0
+	aerialAttackMultiplier = 0.85
+	#【澄空精魂·澄空裂风】风旋将周围敌人向引爆中心聚拢牵引的力度，范围：0.0-3.0，推荐：0.55
+	#Range: 0.0 ~ 3.0
+	aerialPullStrength = 0.55
+	#【澄空精魂·澄空裂风】每层赋予玩家的移动速度加成比例，范围：0.0-1.0，推荐：0.12（+12%/层）
+	#Range: 0.0 ~ 1.0
+	aerialSpeedPerStack = 0.12
+	#【澄空精魂·澄空裂风】玩家疾风移速最大叠加层数，范围：1-10，推荐：3
+	#Range: 1 ~ 10
+	aerialMaxStacks = 3
+	#【澄空精魂·澄空裂风】疾风移速持续时间（tick），范围：20-1200，推荐：120
+	#Range: 20 ~ 1200
+	aerialDurationTicks = 120
+	#【碧水精魂·碧水凝滞】单枚引爆造成的攻击力倍率伤害，范围：0.0-10.0，推荐：0.80
+	#Range: 0.0 ~ 10.0
+	aqueousAttackMultiplier = 0.8
+	#【碧水精魂·碧水凝滞】每层削减敌人攻击力与移动速度的比例，范围：0.0-0.4，推荐：0.15（-15%/层）
+	#Range: 0.0 ~ 0.4
+	aqueousWeakenSlowPerStack = 0.15
+	#【碧水精魂·碧水凝滞】敌人寒潮凝滞最大叠加层数，范围：1-10，推荐：3
+	#Range: 1 ~ 10
+	aqueousMaxStacks = 3
+	#【碧水精魂·碧水凝滞】敌人寒潮凝滞持续时间（tick），范围：20-1200，推荐：120
+	#Range: 20 ~ 1200
+	aqueousDurationTicks = 120
+	#【邪术精魂·邪术蚀魂】单枚引爆造成的攻击力倍率伤害（附带灵灾静默、凋零与自身奥术回响），范围：0.0-10.0，推荐：1.25
+	#Range: 0.0 ~ 10.0
+	eldritchAttackMultiplier = 1.25
+	#【邪术精魂·邪术蚀魂】静默、凋零与奥术回响持续时间（tick），范围：20-1200，推荐：100
+	#Range: 20 ~ 1200
+	eldritchEffectDurationTicks = 100
+	#【幽影精魂·幽影断命】单枚引爆造成的攻击力倍率伤害，范围：0.0-20.0，推荐：2.20
+	#Range: 0.0 ~ 20.0
+	umbralAttackMultiplier = 2.2
+	#【幽影精魂·幽影断命】单枚引爆附加的目标最大生命值比例伤害，范围：0.0-0.5，推荐：0.04（4%）
+	#Range: 0.0 ~ 0.5
+	umbralTargetMaxHpRatio = 0.04
+	#【幽影精魂·幽影断命】单枚最大生命比例伤害上限，范围：1.0-10000.0，推荐：160.0
+	#Range: 1.0 ~ 10000.0
+	umbralMaxHpDamageCapPerSpirit = 160.0
+	#【幽影精魂·幽影断命】对波及敌人施加失明与虚弱的持续时间（tick），范围：20-1200，推荐：100
+	#Range: 20 ~ 1200
+	umbralEffectDurationTicks = 100
+	#【饥渴灵枢】佩戴期间精魂是否禁止作为物品栏或精魂袋材料掉落
+	suppressMaterialSpiritDrops = true
+	#【饥渴灵枢】击杀生物时在原位置转化为战场悬浮精魂的最大数量（0 表示不转化），范围：0-8，推荐：2
+	#Range: 0 ~ 8
+	deathScatterSpiritsMax = 2
+	#【饥渴灵枢】悬浮精魂未被拾取或引爆的存活时限（tick，120 = 6.0 秒），超时将飞回原宿主，范围：20-1200
+	#Range: 20 ~ 1200
+	spiritExpireTicks = 120
+	#【饥渴灵枢】原宿主每吞回一枚精魂恢复自身最大生命值的比例，范围：0.0-1.0，推荐：0.025（2.5%）
+	#Range: 0.0 ~ 1.0
+	hostDevourHealMaxHpRatio = 0.025
+	#【饥渴灵枢】原宿主单枚精魂吞回的最大固定回血上限，范围：1.0-100000.0，推荐：150.0
+	#Range: 1.0 ~ 100000.0
+	hostDevourMaxFlatHeal = 150.0
+	#【饥渴灵枢】原宿主吞回精魂叠加「噬魂狂暴」每层提高的攻击力比例，范围：0.0-2.0，推荐：0.10（+10%/层）
+	#Range: 0.0 ~ 2.0
+	hostFrenzyAttackPerStack = 0.1
+	#【饥渴灵枢】原宿主吞回精魂叠加「噬魂狂暴」每层提高的移动速度比例，范围：0.0-1.0，推荐：0.08（+8%/层）
+	#Range: 0.0 ~ 1.0
+	hostFrenzySpeedPerStack = 0.08
+	#【饥渴灵枢】原宿主「噬魂狂暴」最大叠加层数，范围：1-16，推荐：4
+	#Range: 1 ~ 16
+	hostFrenzyMaxStacks = 4
+	#【饥渴灵枢】原宿主「噬魂狂暴」持续时间（tick），范围：20-1200，推荐：160
+	#Range: 20 ~ 1200
+	hostFrenzyDurationTicks = 160
+

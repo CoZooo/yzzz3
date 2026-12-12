@@ -5,8 +5,36 @@
 	headshot_guide_max_distance = 80.0
 
 [nine_calamities]
-	#Range: 0 ~ 10000
-	hud_x = 6
-	#Range: 0 ~ 10000
-	hud_y = 22
+	hud_enabled = true
+	vfx_enabled = true
+	#Range: -200 ~ 200
+	hud_y_offset = 0
+
+[iaijutsu_ironclad]
+	hud_enabled = true
+	vfx_enabled = true
+	target_echo_enabled = true
+	#Hitlag freeze frame on precise/perfect guard (screen briefly freezes 45-140ms). Default: false
+	#精准/完美格挡成功时的顿帧（画面短暂定格 45~140ms）。默认关闭。
+	hitlag_enabled = false
+	impact_shader_enabled = true
+	#Range: 0.0 ~ 2.0
+	camera_motion_strength = 1.0
+
+[bookburner_tongue_stud]
+	vfx_enabled = true
+
+[undertaker_lantern]
+	hud_enabled = true
+	vfx_enabled = true
+
+[gun_witchs_receiver]
+	hud_enabled = true
+	vfx_enabled = true
+
+[thousand_masks_playbook]
+	hud_enabled = true
+	vfx_enabled = true
+	#Range: -200 ~ 200
+	hud_y_offset = 0
 

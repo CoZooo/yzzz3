@@ -3,40 +3,75 @@
 	#持刀纳鞘期间每秒获得的剑势层数，范围：0.0-20.0，推荐：1.0
 	#Range: 0.0 ~ 20.0
 	pressurePerSecond = 1.0
-	#达成完美或精准格挡时额外获得的剑势层数，范围：0-10，推荐：2
+	#纳刀自动回复剑势的自然上限层数（超出部分仅可通过完美/精准格挡叠加至 maxPressureStacks），范围：0-30，推荐：3
+	#Range: 0 ~ 30
+	autoPressureMaxStacks = 3
+	#达成完美或精准格挡时额外获得的剑势层数，范围：0-10，推荐：1
 	#Range: 0 ~ 10
 	guardPressureGain = 1
-	#剑势最大层数上限，范围：1-30，推荐：10
+	#剑势最大层数上限（自然上限 + 额外上限），范围：1-30，推荐：5（自然 3 层 + 额外 2 层）
 	#Range: 1 ~ 30
 	maxPressureStacks = 5
-	#每层剑势提供的纳刀移动速度加成比例，范围：0.0-2.0，推荐：0.05
-	#0.05 表示每层剑势提高 5% 移速
+	#自然剑势（纳刀自动回复段，默认 1~3 层）每累计多少层延长一次【精准格挡】判定窗口，范围：1-30，推荐：1
+	#Range: 1 ~ 30
+	naturalPreciseWindowStepStacks = 1
+	#自然剑势每达标一次延长的【精准格挡】判定窗口时长（tick），范围：0-20，推荐：2（0.10 秒；设为 0 关闭）
+	#例如默认基础 0.30s/0.55s、每 1 层 +2 tick 时：1/2/3 层精准段分别延长至 0.65s / 0.75s / 0.85s
+	#Range: 0 ~ 20
+	naturalPreciseWindowBonusTicks = 2
+	#额外剑势（格挡超充段，默认超出自然上限的 2 层）每累计多少层延长一次【完美格挡】判定窗口，范围：1-30，推荐：1
+	#Range: 1 ~ 30
+	extraPerfectWindowStepStacks = 1
+	#额外剑势每达标一次延长的【完美格挡】判定窗口时长（tick，精准窗整体顺延），范围：0-20，推荐：2（0.10 秒；设为 0 关闭）
+	#例如默认基础 0.30s、每 1 层额外剑势 +2 tick 时：4 层完美 0.40s，5 层满势完美 0.50s
+	#Range: 0 ~ 20
+	extraPerfectWindowBonusTicks = 2
+	#持刀未格挡或架刀遭背袭受击清空全部剑势时，每层剑势使本次所受伤害独立降低的比例，范围：0.0-0.50，推荐：0.10（每层 10%；设为 0.0 关闭减伤）
+	#按独立乘区结算：最终倍率 = (1 + unguardedExtraDamage) * (1 - 层数 * 每层减伤)，默认 3 层约 1.05x、5 层约 0.75x
+	#Range: 0.0 ~ 0.5
+	unguardedPressureDamageReductionPerStack = 0.1
+	#每层剑势提供的纳刀移动速度加成比例（默认关闭），范围：0.0-2.0，默认：0.0
 	#Range: 0.0 ~ 2.0
-	sheathedSpeedPerStack = 0.1
+	sheathedSpeedPerStack = 0.0
 	#纳刀期间每秒自动提升的拔刀剑连击评分点数，范围：0-3000，推荐：150
 	#拔刀剑每 300 点为一阶评分，纳刀期间自动攀升并保底不衰减的上限均为 S
 	#Range: 0 ~ 3000
 	rankPointsPerSecond = 150
+	#达成完美格挡后将评分临时提升至 SSS 并保持不衰减的时长（tick），范围：0-400，推荐：60
+	#60 表示保持 3.0 秒后开始自然衰减（衰减至 S 后止跌）
+	#Range: 0 ~ 400
+	perfectGuardRankHoldTicks = 60
+	#达成精准格挡后将评分临时提升至 SS 并保持不衰减的时长（tick），范围：0-400，推荐：60
+	#60 表示保持 3.0 秒后开始自然衰减（衰减至 S 后止跌）
+	#Range: 0 ~ 400
+	preciseGuardRankHoldTicks = 60
 	#手持拔刀剑时持续吸引周围敌对生物仇恨的半径（格），范围：0.0-64.0，推荐：16.0（设为 0 关闭）
 	#Range: 0.0 ~ 64.0
 	aggroRadius = 16.0
 	#吸引周围敌对生物仇恨的检测间隔（tick），范围：2-200，推荐：10
 	#Range: 2 ~ 200
 	aggroIntervalTicks = 10
+	#【敛刃引敌】被动嘲讽黑名单（填入生物实体注册名，例如 faded_conquest_2:faded_king）。
+	#列表中的生物不会被主动吸引或锁定仇恨，适合有特殊脱战机制的 Boss。
+	aggroBlacklist = []
 	#按住右键架刀招架期间的移速倍率，范围：0.10-1.00，推荐：0.55
 	#Range: 0.1 ~ 1.0
 	guardMoveSpeedMultiplier = 0.55
 	#正面可招架扇区总角度（度），范围：60.0-360.0，推荐：180.0
 	#Range: 60.0 ~ 360.0
 	guardFacingAngleDegrees = 180.0
-	#【完美格挡】判定窗口（前 X 秒对应的 tick 数），范围：1-40，推荐：7
-	#7 表示举刀前 0.35 秒内为完美格挡（免除伤害、弹反投射物、左键释放完美 SA）
+	#【完美格挡】基础判定窗口（前 X 秒对应的 tick 数），范围：1-40，推荐：6
+	#6 表示基础举刀前 0.30 秒内为完美格挡（随额外剑势延长；免除伤害、弹反投射物、左键释放完美 SA）
 	#Range: 1 ~ 40
-	perfectWindowTicks = 5
-	#【精准格挡】结束时间（Y 秒对应的 tick 数，需大于 perfectWindowTicks），范围：2-80，推荐：12
-	#12 表示 0.35 ~ 0.6 秒为精准格挡（减免 80% 伤害、左键释放 SA），0.6 秒后转为普通格挡
+	perfectWindowTicks = 6
+	#【精准格挡】基础结束时间（Y 秒对应的 tick 数，需大于 perfectWindowTicks），范围：2-80，推荐：11
+	#11 表示基础 0.30 ~ 0.55 秒为精准格挡（随自然剑势延长；减免 80% 伤害、左键释放 SA），结束后转为普通格挡
 	#Range: 2 ~ 80
-	preciseWindowTicks = 12
+	preciseWindowTicks = 11
+	#达成【完美格挡】时是否立即清除自身所有负面状态效果（MobEffectCategory.HARMFUL），推荐：true
+	perfectGuardClearsHarmfulEffects = true
+	#达成【精准格挡】时是否拦截本次受击同步附加的负面状态（例如整合包受击虚空化/流血/迟缓；不清除既有负面状态），推荐：true
+	preciseGuardBlocksOnHitHarmfulEffects = true
 	#完美或精准格挡成功后的多段连击自动招架保护时长（tick），范围：0-40，推荐：5
 	#Range: 0 ~ 40
 	followUpSafetyTicks = 5
@@ -47,7 +82,11 @@
 	#完美格挡弹开近战攻击者后施加的短暂击昏时长（tick），范围：0-100，推荐：12
 	#12 表示震晕普通近战目标 0.60 秒（Boss 默认免疫；设为 0 关闭）
 	#Range: 0 ~ 100
-	perfectParryStunTicks = 25
+	perfectParryStunTicks = 12
+	#精准格挡弹开近战攻击者后施加的极短击昏时长（tick），范围：0-100，推荐：6
+	#6 表示震晕普通近战目标 0.30 秒（短于完美格挡，Boss 默认免疫；设为 0 关闭）
+	#Range: 0 ~ 100
+	preciseParryStunTicks = 6
 	#同一攻击源两次触发完美/精准格挡之间的最短间隔（tick），范围：0-40，推荐：8
 	#8 表示同一目标 0.40 秒内的极速连击不会重复刷出完美/精准格挡（不影响 0.5 秒及以上的常规连招弹刀）
 	#Range: 0 ~ 40
@@ -58,30 +97,38 @@
 	continuousStreamSuppressTicks = 20
 	#【精准格挡】减免的伤害比例，范围：0.0-1.0，推荐：0.80
 	#Range: 0.0 ~ 1.0
-	preciseDamageReduction = 0.75
+	preciseDamageReduction = 0.8
 	#【普通格挡】减免的伤害比例，范围：0.0-1.0，推荐：0.60
 	#Range: 0.0 ~ 1.0
-	normalDamageReduction = 0.5
+	normalDamageReduction = 0.6
 	#单次普通格挡期间累计承受多少次正面攻击后破防失衡（N 次），范围：1-20，推荐：2
 	#松手重新架刀可重置当次计数；一旦累计满 N 次则破防清空剑势并进入失衡状态
 	#Range: 1 ~ 20
-	normalGuardMaxHits = 3
+	normalGuardMaxHits = 2
 	#达成完美或精准格挡后，左键发动反击的有效持续时长（tick），范围：10-200，推荐：60
 	#60 表示 3.0 秒内可按左键消耗全部剑势发动反击
 	#Range: 10 ~ 200
 	counterLeftClickWindowTicks = 60
-	#完美格挡反击时，每层剑势提高的本次伤害比例，范围：0.0-20.0，推荐：1.00
+	#完美格挡反击时，每层剑势提高的本次伤害比例，范围：0.0-20.0，推荐：2.00
+	#2.00 表示每层剑势使伤害提高 200%（例如 5 层为 1 + 5 * 200% = 11.0 倍）
+	#Range: 0.0 ~ 20.0
+	perfectDamageBonusPerStack = 2.0
+	#精准格挡反击时，每层剑势提高的本次伤害比例，范围：0.0-20.0，推荐：1.00
 	#1.00 表示每层剑势使伤害提高 100%（例如 5 层为 1 + 5 * 100% = 6.0 倍）
 	#Range: 0.0 ~ 20.0
-	perfectDamageBonusPerStack = 1.0
-	#精准格挡反击时，每层剑势提高的本次伤害比例，范围：0.0-20.0，推荐：0.50
-	#0.50 表示每层剑势使伤害提高 50%（例如 5 层为 1 + 5 * 50% = 3.5 倍）
-	#Range: 0.0 ~ 20.0
-	preciseDamageBonusPerStack = 0.5
-	#反击有效期内再次右键达成完美或精准格挡时，每次使下次反击伤害提高的独立乘区比例，范围：0.0-10.0，推荐：1.20
-	#1.20 表示每次续防成功独立提高 120%（续防 1 次 ×2.2，续防 2 次 ×3.4……失手或落入普通格挡则清空）
+	preciseDamageBonusPerStack = 1.0
+	#完美格挡反击 SA 的释放速度提升比例，范围：0.0-1.0，推荐：0.60
+	#0.60 表示提高 60% 释放速度（采用逐帧步进兼容本体与附属 SA；设为 0 关闭并隐藏提示文案）
+	#Range: 0.0 ~ 1.0
+	perfectCounterSaSpeedBonus = 0.6
+	#精准格挡反击 SA 的释放速度提升比例，范围：0.0-1.0，推荐：0.40
+	#0.40 表示提高 40% 释放速度（设为 0 关闭并隐藏提示文案）
+	#Range: 0.0 ~ 1.0
+	preciseCounterSaSpeedBonus = 0.4
+	#反击有效期内再次右键达成完美或精准格挡时，每次使下次反击伤害提高的独立乘区比例，范围：0.0-10.0，推荐：1.50
+	#1.50 表示每次续防成功独立提高 150%（续防 1 次 ×2.5，续防 2 次 ×4.0……失手或落入普通格挡则清空）
 	#Range: 0.0 ~ 10.0
-	chainDamageBonusPerSuccess = 1.0
+	chainDamageBonusPerSuccess = 1.5
 	#连续续防加成的最大叠加次数上限，范围：0-20，推荐：10
 	#Range: 0 ~ 20
 	maxChainBonusCount = 10
@@ -99,30 +146,7 @@
 	#持刀未格挡或架刀期间被从背后击中时，承受伤害提高的比例，范围：0.0-10.0，推荐：0.50
 	#0.50 表示承受伤害提高 50%
 	#Range: 0.0 ~ 10.0
-	unguardedExtraDamage = 0.3
-	#达成完美格挡后将评分临时提升至 SSS 并保持不衰减的时长（tick），范围：0-400，推荐：60
-	#60 表示保持 3.0 秒后开始自然衰减（衰减至 S 后止跌）
-	#Range: 0 ~ 400
-	perfectGuardRankHoldTicks = 60
-	#达成精准格挡后将评分临时提升至 SS 并保持不衰减的时长（tick），范围：0-400，推荐：60
-	#60 表示保持 3.0 秒后开始自然衰减（衰减至 S 后止跌）
-	#Range: 0 ~ 400
-	preciseGuardRankHoldTicks = 60
-	#【敛刃引敌】被动嘲讽黑名单（填入生物实体注册名，例如 faded_conquest_2:faded_king）。
-	#列表中的生物不会被主动吸引或锁定仇恨，适合有特殊脱战机制的 Boss。
-	aggroBlacklist = []
-	#精准格挡弹开近战攻击者后施加的极短击昏时长（tick），范围：0-100，推荐：6
-	#6 表示震晕普通近战目标 0.30 秒（短于完美格挡，Boss 默认免疫；设为 0 关闭）
-	#Range: 0 ~ 100
-	preciseParryStunTicks = 6
-	#完美格挡反击 SA 的释放速度提升比例，范围：0.0-1.0，推荐：0.60
-	#0.60 表示提高 60% 释放速度（采用逐帧步进兼容本体与附属 SA；设为 0 关闭并隐藏提示文案）
-	#Range: 0.0 ~ 1.0
-	perfectCounterSaSpeedBonus = 0.6
-	#精准格挡反击 SA 的释放速度提升比例，范围：0.0-1.0，推荐：0.40
-	#0.40 表示提高 40% 释放速度（设为 0 关闭并隐藏提示文案）
-	#Range: 0.0 ~ 1.0
-	preciseCounterSaSpeedBonus = 0.4
+	unguardedExtraDamage = 0.5
 
 	[iaijutsu_ironclad.counterPenetration]
 		#是否启用弹反后触发的左键反击 SA 穿透体系，默认：true

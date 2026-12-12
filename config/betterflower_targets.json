@@ -1,5 +1,7 @@
 {
-  "provide_effect": [],
+  "provide_effect": [
+    "minecraft:poison"
+  ],
   "immunity_effect": [
     "goety:explosive",
     "gunsmithlib:crossfire",

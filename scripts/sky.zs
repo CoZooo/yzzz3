@@ -26,6 +26,7 @@ craftingTable.addShapeless("aether.quicksoil.sky", <item:aether:quicksoil>, [<it
 craftingTable.addShapeless("aquaculture.box.sky.1", <item:aquaculture:box>, [<item:majruszsaccessories:angler_trophy>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("aquaculture.box.sky.2", <item:aquaculture:box>, [<item:majruszsaccessories:unbreakable_fishing_line>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("crabbersdelight.can.sky", <item:crabbersdelight:can>, [<tag:items:forge:cooked_fishes>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("malum.block_of_living_flesh.sky", <item:malum:block_of_living_flesh>*8, [<item:youkaishomecoming:flesh>, <item:goety:philosophers_stone>.reuse()]);
 
 //
 craftingTable.removeByName("goety:psgold");
@@ -34,6 +35,7 @@ craftingTable.removeByName("goety:psgold");
 campfire.addRecipe("minecraft.raw_iron.sky", <item:minecraft:raw_iron>, <item:irons_spellbooks:blood_vial>, 2.0, 600);
 campfire.addRecipe("minecraft.raw_iron.sky.1", <item:minecraft:raw_iron>, <item:crabbersdelight:can>, 2.0, 600);
 campfire.addRecipe("minecraft.raw_iron.sky.2", <item:minecraft:raw_iron>, <item:aquaculture:tin_can>, 2.0, 600);
+campfire.addRecipe("sons_of_sins.flesh_block.sky", <item:sons_of_sins:flesh_block>, <item:malum:block_of_living_flesh>, 2.0, 600);
 
 //滴水石锥
 recipes.addJsonRecipe("minecraft.sand.sky",{ 
@@ -323,6 +325,30 @@ recipes.addJsonRecipe("treasurebags.nature.sky",{
     block_in: "minecraft:gravel",
     post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_gravel{LootTable:\"treasurebags:bags/nature\"} replace minecraft:gravel"}
 });
+
+
+/*
+recipes.addJsonRecipe("sons_of_sins.flesh_block.minecraft.dirt.sky",{ 
+    type:"lychee:random_block_ticking",
+    block_in: "sons_of_sins:flesh_block",
+    post:  {  type: "place",  block: "minecraft:dirt"}
+});
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

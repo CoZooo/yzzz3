@@ -77,6 +77,13 @@
       "spawns": "archaeology",
       "surroundingBlocks": "default",
       "spreads": "default"
+    },
+    {
+      "name": "flesh",
+      "file": "flesh.nbt",
+      "spawns": "default",
+      "surroundingBlocks": "default",
+      "spreads": "default"
     }
   ]
 }

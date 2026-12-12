@@ -1,5 +1,4 @@
 
-#TLM Silent Blade in Blue (车万女仆：儚剑抄) — Client Combat HUD & Visuals
 [combat_hud]
 	#Display minimal combat HUD (Rank + Archetype Gauge) above active Silent Blade maids.
 	show_maid_hud = true
@@ -15,8 +14,8 @@
 	#Maximum render distance in blocks for the maid's combat HUD.
 	#Range: 4.0 ~ 128.0
 	maid_hud_max_distance = 28.0
-	#Render maid's combat HUD without depth clipping when within max distance.
+	#Render maid's combat HUD without depth clipping.
 	maid_hud_through_walls = false
-	#Show compact archetype gauge beneath Rank (SA Charge tier for Tassel / Pressure & Parry Chain pips for Scabbard).
+	#Show compact archetype gauge beneath Rank.
 	show_archetype_gauge = true
 
